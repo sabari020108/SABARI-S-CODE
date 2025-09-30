@@ -1,0 +1,45 @@
+h1,h2{
+   color:white;
+   text-align: center;
+}
+body{
+   background-color: rgb(62, 66, 77);
+   color: white;
+}
+.MANI{
+   text-align: center;
+}
+.STARTER{
+   text-align: center;
+   
+}
+.DESERT{
+   text-align: center;
+   
+}
+.SPECIAL{
+   text-align: center;
+}
+div{
+   padding: 20px;
+   background-color: rgb(78, 76, 76);
+   border-radius: 7px;
+   border: 10px;
+   margin:1px ;
+   padding-left: 480px;
+}
+ul{
+   padding: 20px;
+   text-align: center;
+   padding-right: 480px;
+   font-size: large;
+}
+h2{
+   text-align: center;
+   padding-right: 480px;
+}
+.spe{
+
+padding-right: 480px
+}
+
